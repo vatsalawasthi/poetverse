@@ -97,7 +97,7 @@ export default function CreatePoemPage() {
         tokens: 568,
         latencyMs: 890,
         cost: "$0.0035",
-        status: "Trace transmitted to Morse AI"
+        status: "Trace transmitted to Amund"
       });
       setIsGeneratingAI(false);
     }, 700);
@@ -133,10 +133,10 @@ ${aiSuggestion}` : aiSuggestion;
       })
     })
       .then(res => res.json())
-      .then(data => console.log('Morse AI Trace dispatched:', data))
+      .then(data => console.log('Amund Trace dispatched:', data))
       .catch(err => console.debug('Trace dispatch fallback:', err));
 
-    setAiOutcomeMessage("Outcome recorded: Stanza accepted & merged. Traced in Morse AI (Cost: $0.0035, Outcome: SUCCESS)");
+    setAiOutcomeMessage("Outcome recorded: Stanza accepted & merged. Traced in Amund (Cost: $0.0035, Outcome: SUCCESS)");
     setAiSuggestion(null);
     setTimeout(() => setAiOutcomeMessage(null), 5000);
   };
@@ -343,7 +343,7 @@ ${aiSuggestion}` : aiSuggestion;
                     <Bot className="w-4 h-4 text-amber-400" />
                     <span>AI Co-Author Suggestion</span>
                     <span className="text-[10px] px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-200 border border-amber-500/30">
-                      Morse AI Instrumented
+                      Amund Instrumented
                     </span>
                   </div>
                   {telemetryStats && (
